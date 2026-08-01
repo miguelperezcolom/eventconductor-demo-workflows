@@ -18,13 +18,12 @@ steps:
     preconditionStepId: validate
     timeout: 30000
     retries: 2
-    rollbackable: true
-    compensationStepId: refund
-  - id: refund
+  - id: ship
     type: ACTION
-    name: Refund card
-    topic: payment-service
+    name: Ship order
+    topic: shipping-service
+    preconditionStepId: charge
   - id: end
     type: END
     name: Done
-    preconditionStepId: charge
+    preconditionStepId: ship
