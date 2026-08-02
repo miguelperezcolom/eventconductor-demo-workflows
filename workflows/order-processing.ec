@@ -1,7 +1,6 @@
 id: order-processing
 name: Order processing (demo)
 version: 1
-status: ACTIVE
 steps:
   - id: start
     type: START

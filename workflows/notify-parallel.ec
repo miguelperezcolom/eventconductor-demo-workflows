@@ -1,7 +1,6 @@
 id: notify-parallel
 name: Parallel notifications (FORK / JOIN·AND)
 version: 1
-status: ACTIVE
 steps:
   - id: start
     type: START
